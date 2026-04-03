@@ -28,3 +28,5 @@
 ### Halaman Favorite Diperbarui
 ![gambar](https://github.com/user-attachments/assets/37d1b878-0ed8-4f3c-b378-7a8c81df812e)
 
+### Link GDrive
+[Link GDrive](https://drive.google.com/drive/folders/1Rb2y3ORZPSpFNfRgpzIEOKcYVbVgLPrU?usp=sharing)
